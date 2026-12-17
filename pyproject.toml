@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "errbot-plugin-calcbot"
 version = "0.1.0"
 description = "Errbot plugin for calculating expressions, solving equations, and converting units using qalc."
-readme = "README.rst"
+readme = "README.md"
 requires-python = ">=3.12"
 
 [project.optional-dependencies]
