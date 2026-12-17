@@ -1,0 +1,12 @@
+[Core]
+Name = CalcBot
+Module = calcbot
+
+[Documentation]
+Description = Smart calculator, unit converter, and math solver powered by qalc.
+
+[Python]
+Version = 3
+
+[Errbot]
+min = 6.1.0
